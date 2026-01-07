@@ -1,0 +1,47 @@
+# AI Blog Generator - Python Dependencies
+
+# Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Database
+sqlalchemy[asyncio]>=2.0.25
+asyncpg>=0.29.0
+alembic>=1.13.0
+
+# AI Clients
+anthropic>=0.18.0
+openai>=1.10.0
+
+# SEO Analysis (CRITICAL for RTB #2!)
+textstat>=0.7.3
+python-slugify>=8.0.1
+
+# Scheduling
+croniter>=2.0.1
+
+# HTTP Client
+httpx>=0.26.0
+
+# Security
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+cryptography>=42.0.0
+
+# Utilities
+python-multipart>=0.0.6
+python-dotenv>=1.0.0
+
+# Development & Testing
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+pytest-cov>=4.1.0
+aiosqlite>=0.19.0  # SQLite async driver for testing
+black>=24.1.0
+ruff>=0.1.0
+mypy>=1.8.0
+
+# Optional: Redis for caching
+# redis>=5.0.0
